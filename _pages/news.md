@@ -19,6 +19,7 @@
 </style>  
 <div class="scrollable-area">  
     <ul>
+    <li><em>2026.11</em>: Our Special Session proposal, <a href="https://ijcnn.org/2027/special-session/security-and-privacy-issues-in-generative-models">“Security and Privacy Issues in Generative Models,”</a> has been accepted at IJCNN 2027, to be held in Cape Town, South Africa. We welcome submissions on security and privacy challenges in generative models. The submission deadline is 31 January 2027.</li>
     <li><em>2026.10</em>: I'm honored to have received a 2026 UniSQ Stellar Award Commendation from a student in recognition of my dedication to student learning, academic mentorship, and career development.</li>
     <li><em>2026.10</em>: I have been appointed as an Associate Editor of <a href="https://ctsoc.ieee.org/publications/ieee-transactions-on-consumer-electronics">IEEE Transactions on Consumer Electronics</a>.</li>
     <li><em>2026.09</em>: Excited to share that our team has one paper accepted at NeurIPS 2026!</li>
